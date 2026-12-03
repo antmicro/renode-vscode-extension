@@ -261,7 +261,7 @@ export class RenodePluginContext {
   }
 
   async createUARTWebview(machine: string, uart: string) {
-    await this.createUiWebview('UARTs', machine, uart);
+    await this.createUiWebview('UART', machine, uart);
   }
 
   async createSensorsWebview(machine: string) {
