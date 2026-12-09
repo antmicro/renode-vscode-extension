@@ -18,8 +18,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0(ws@8.18.1)
       renode-ws-api:
-        specifier: github:antmicro/renode-ws-api#6ebe12ee67269e8b6472d668fe39c0e0929b6dc8
-        version: https://codeload.github.com/antmicro/renode-ws-api/tar.gz/6ebe12ee67269e8b6472d668fe39c0e0929b6dc8(ws@8.18.1)
+        specifier: github:antmicro/renode-ws-api#a66255217331a3768086a91770ff8bb30425d32b
+        version: https://codeload.github.com/antmicro/renode-ws-api/tar.gz/a66255217331a3768086a91770ff8bb30425d32b(ws@8.18.1)
     devDependencies:
       '@playwright/test':
         specifier: 1.64.1
@@ -2053,9 +2053,9 @@ packages:
     resolution: {integrity: sha512-dYqgNSZbDwkaJ2ceRd9ojCGjBq+mOm9LmtXnAnEGyHhN/5R7iDW2TRw3h+o/jCFxus3P2LfWIIiwowAjANm7IA==}
     engines: {node: '>= 0.4'}
 
-  renode-ws-api@https://codeload.github.com/antmicro/renode-ws-api/tar.gz/6ebe12ee67269e8b6472d668fe39c0e0929b6dc8:
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/antmicro/renode-ws-api/tar.gz/6ebe12ee67269e8b6472d668fe39c0e0929b6dc8}
-    version: 1.11.0
+  renode-ws-api@https://codeload.github.com/antmicro/renode-ws-api/tar.gz/a66255217331a3768086a91770ff8bb30425d32b:
+    resolution: {gitHosted: true, integrity: sha512-zoDj4Sqezs6dcFbh+khDB7UY/kOC77oMQlZoP4RnyWOe9A664En+O3d6nHQj5VcerJ5TdSchR1nQ8PwAs+eFfQ==, tarball: https://codeload.github.com/antmicro/renode-ws-api/tar.gz/a66255217331a3768086a91770ff8bb30425d32b}
+    version: 1.12.1
 
   require-directory@2.1.1:
     resolution: {integrity: sha512-fGxEI7+wsG9xrvdjsrlmL22OMTTiHRwAMroiEeMgq8gzoLC/PQr7RsRDSTLUg/bZAZtF+TVIkHc6/4RIKrui+Q==}
@@ -4818,7 +4818,7 @@ snapshots:
       gopd: 1.2.0
       set-function-name: 2.0.2
 
-  renode-ws-api@https://codeload.github.com/antmicro/renode-ws-api/tar.gz/6ebe12ee67269e8b6472d668fe39c0e0929b6dc8(ws@8.18.1):
+  renode-ws-api@https://codeload.github.com/antmicro/renode-ws-api/tar.gz/a66255217331a3768086a91770ff8bb30425d32b(ws@8.18.1):
     dependencies:
       isomorphic-ws: 5.0.0(ws@8.18.1)
       semver: 7.8.5
