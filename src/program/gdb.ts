@@ -137,7 +137,10 @@ export class RenodeGdbDebugSession extends MI2DebugSession {
 
     if (args.resc) {
       let resc = args.resc;
-      if (isRemote) {
+      if (resc.startsWith('@')) {
+        // Use built-in Renode script
+        resc = resc.slice(1);
+      } else if (isRemote) {
         const resp = await this.pluginCtx.sendFileFromPath(args.resc);
         resc = resp.path;
       } else if (!path.isAbsolute(resc)) {
